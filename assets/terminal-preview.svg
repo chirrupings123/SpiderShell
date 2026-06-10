@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430">
+  <rect width="900" height="430" rx="14" fill="#111217"/>
+  <rect width="900" height="38" rx="14" fill="#23242b"/>
+  <circle cx="24" cy="19" r="6" fill="#ff5f57"/><circle cx="44" cy="19" r="6" fill="#febc2e"/><circle cx="64" cy="19" r="6" fill="#28c840"/>
+  <text x="450" y="24" fill="#d8d8dc" font-family="Menlo,monospace" font-size="13" text-anchor="middle">SpiderShell</text>
+  <g font-family="Menlo,monospace" font-size="16">
+    <text x="28" y="78" fill="#ef3340">SpiderShell</text><text x="139" y="78" fill="#d8d8dc">v1.0.0 | your friendly neighborhood command line</text>
+    <text x="28" y="108" fill="#8a8b92">Type help to explore the web.</text>
+    <text x="28" y="154" fill="#ef3340">🕷 miles@SpiderShell ~/projects &gt;</text><text x="380" y="154" fill="#f4f4f5"> echo "Anyone can wear the mask."</text>
+    <text x="28" y="184" fill="#d8d8dc">Anyone can wear the mask.</text>
+    <text x="28" y="230" fill="#ef3340">🕷 miles@SpiderShell ~/projects &gt;</text><text x="380" y="230" fill="#f4f4f5"> ls | grep cpp</text>
+    <text x="28" y="260" fill="#d8d8dc">main.cpp</text>
+    <text x="28" y="306" fill="#ef3340">🕷 miles@SpiderShell ~/projects &gt;</text><text x="380" y="306" fill="#f4f4f5"> sleep 10 &amp;</text>
+    <text x="28" y="336" fill="#d8d8dc">[1] 48291</text>
+    <text x="28" y="382" fill="#ef3340">🕷 miles@SpiderShell ~/projects &gt;</text>
+  </g>
+</svg>
